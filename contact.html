@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Store | تواصل معنا</title>
+  <meta
+    name="description"
+    content="تواصل مع فريق Mohamed Store للدعم - Contact support for order help and product questions."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-bar">
+      <p>شحن مجاني للطلبات فوق EGP 2500 | Free shipping on orders over EGP 2500</p>
+    </div>
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Mohamed Store</a>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية | Home</a></li>
+        <li><a href="shop.html">المتجر | Shop</a></li>
+        <li><a href="#">المجموعات | Collections</a></li>
+        <li><a href="#">من نحن | About</a></li>
+        <li><a href="contact.html">تواصل معنا | Contact</a></li>
+      </ul>
+      <button class="cart-button" id="cartBtn" aria-label="Open cart">
+        السلة | Cart <span id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro container">
+      <p class="eyebrow">تواصل معنا | Get in Touch</p>
+      <h1>نحن هنا لمساعدتك | We are here to help</h1>
+      <p>أرسل رسالتك وسنرد خلال يوم عمل | Send us a message and we will reply within one business day.</p>
+    </section>
+
+    <section class="contact-section container">
+      <div class="contact-card">
+        <h2>نموذج التواصل | Contact Form</h2>
+        <form id="contactForm" class="contact-form">
+          <label for="name">الاسم الكامل | Full Name</label>
+          <input id="name" name="name" type="text" placeholder="محمد أحمد | Jane Doe" required />
+
+          <label for="contactEmail">البريد الإلكتروني | Email Address</label>
+          <input
+            id="contactEmail"
+            name="contactEmail"
+            type="email"
+            placeholder="mohamed@example.com"
+            required
+          />
+
+          <label for="message">الرسالة | Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="كيف نقدر نساعدك اليوم؟ | How can we help you today?"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn btn-primary">إرسال الرسالة | Send Message</button>
+          <p id="contactMessage" class="contact-message" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="contact-card">
+        <h2>موقعنا | Our Location</h2>
+        <p>123 Market Street, Downtown, San Francisco, CA</p>
+        <div class="map-box" role="img" aria-label="Map showing Mohamed Store location">
+          <p>معاينة الخريطة | Interactive map preview</p>
+          <p class="map-subtext">افتح في Google Maps للاتجاهات | Open in Google Maps for directions.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Mohamed Store. جميع الحقوق محفوظة | All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Store | متجر عصري حديث</title>
+  <meta
+    name="description"
+    content="اكتشف منتجات مميزة وعروض يومية في Mohamed Store - Discover premium essentials and daily deals."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-bar">
+      <p>شحن مجاني للطلبات فوق EGP 2500 | Free shipping on orders over EGP 2500</p>
+    </div>
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Mohamed Store</a>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية | Home</a></li>
+        <li><a href="shop.html">المتجر | Shop</a></li>
+        <li><a href="#">المجموعات | Collections</a></li>
+        <li><a href="#">من نحن | About</a></li>
+        <li><a href="contact.html">تواصل معنا | Contact</a></li>
+      </ul>
+      <button class="cart-button" id="cartBtn" aria-label="Open cart">
+        السلة | Cart <span id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">تشكيلة الموسم الجديد | New Season Collection</p>
+          <h1>ارتقِ بإطلالتك مع أساسيات عصرية | Elevate your style with modern essentials</h1>
+          <p>
+            استكشف منتجات مختارة بعناية تجمع بين الراحة والجودة.
+            Explore curated products for comfort, quality, and confidence.
+          </p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-primary">تسوق الآن | Shop Now</a>
+            <a href="#" class="btn btn-secondary">شاهد الكتالوج | View Lookbook</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <p class="hero-card-label">عرض رائج | Trending Deal</p>
+          <h3>حذاء Minimal الرياضي | Minimal Sneakers</h3>
+          <p>خصم 30% لفترة محدودة | 30% off for a limited time.</p>
+          <button class="btn btn-primary add-to-cart">أضف إلى السلة | Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="products container">
+      <div class="section-heading">
+        <h2>منتجات مميزة | Featured Products</h2>
+        <a href="shop.html">عرض الكل | See all</a>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image placeholder-1"></div>
+          <h3>هودي عصري | Urban Hoodie</h3>
+          <p>EGP 2450.00</p>
+          <button class="btn btn-secondary add-to-cart">أضف إلى السلة | Add to Cart</button>
+        </article>
+        <article class="product-card">
+          <div class="product-image placeholder-2"></div>
+          <h3>ساعة كلاسيك | Classic Watch</h3>
+          <p>EGP 5950.00</p>
+          <button class="btn btn-secondary add-to-cart">أضف إلى السلة | Add to Cart</button>
+        </article>
+        <article class="product-card">
+          <div class="product-image placeholder-3"></div>
+          <h3>حقيبة جلد | Leather Bag</h3>
+          <p>EGP 4450.00</p>
+          <button class="btn btn-secondary add-to-cart">أضف إلى السلة | Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="categories">
+      <div class="container">
+        <h2>تسوق حسب الفئة | Shop by Category</h2>
+        <div class="category-grid">
+          <a href="#" class="category-card">رجالي | Men</a>
+          <a href="#" class="category-card">حريمي | Women</a>
+          <a href="#" class="category-card">إكسسوارات | Accessories</a>
+          <a href="#" class="category-card">أحذية | Footwear</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter container">
+      <div class="newsletter-box">
+        <h2>ابقَ على اطلاع | Stay in the loop</h2>
+        <p>اشترك ليصلك الجديد والعروض الحصرية أسبوعيًا | Get new arrivals and exclusive offers weekly.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="email" placeholder="أدخل بريدك الإلكتروني | Enter your email" required />
+          <button type="submit" class="btn btn-primary">اشترك | Subscribe</button>
+        </form>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Mohamed Store. جميع الحقوق محفوظة | All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
